@@ -115,9 +115,9 @@ Practical data analysis, cleaning, transformation and reporting solutions.
 I'm interested in collaborating on innovative software projects, AI applications, automation and open-source development.
 
 - **GitHub:** https://github.com/nobleteq
-- **LinkedIn:** YOUR_LINKEDIN_URL
-- **Portfolio:** YOUR_PORTFOLIO_URL
-- **Email:** YOUR_PROFESSIONAL_EMAIL
+- **LinkedIn:** https://www.linkedin.com/in/emmanuel-nneji-802b6356/
+- **Portfolio:** https://nobleteq.github.io/My_portfolio/
+- **Email:** manuelnneji1@gmail.com
 
 ---
 
